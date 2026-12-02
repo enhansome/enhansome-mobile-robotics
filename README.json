@@ -19,7 +19,7 @@
             "open_issues": 4,
             "owner": "Developer-Y",
             "repo": "cs-video-courses",
-            "stars": 85105,
+            "stars": 85113,
             "topics": [
               "algorithms",
               "bioinformatics",
@@ -59,7 +59,7 @@
             "open_issues": 4,
             "owner": "Developer-Y",
             "repo": "cs-video-courses",
-            "stars": 85105,
+            "stars": 85113,
             "topics": [
               "algorithms",
               "bioinformatics",
@@ -99,7 +99,7 @@
             "open_issues": 97,
             "owner": "jbhuang0604",
             "repo": "awesome-computer-vision",
-            "stars": 23671,
+            "stars": 23674,
             "topics": []
           },
           "first_seen": "2026-08-28T22:22:50.899Z"
@@ -116,11 +116,11 @@
             "id": 30907774,
             "language": "Jupyter Notebook",
             "license": null,
-            "last_commit": "2026-11-26T16:38:43Z",
+            "last_commit": "2026-12-02T01:00:43Z",
             "open_issues": 220,
             "owner": "spmallick",
             "repo": "learnopencv",
-            "stars": 23265,
+            "stars": 23269,
             "topics": [
               "ai",
               "computer-vision",
@@ -155,7 +155,7 @@
             "open_issues": 0,
             "owner": "stas00",
             "repo": "ml-engineering",
-            "stars": 19762,
+            "stars": 19769,
             "topics": [
               "ai",
               "debugging",
@@ -193,7 +193,7 @@
             "open_issues": 7,
             "owner": "federico-busato",
             "repo": "Modern-CPP-Programming",
-            "stars": 16335,
+            "stars": 16344,
             "topics": [
               "c-plus-plus",
               "code-quality",
@@ -233,7 +233,7 @@
             "open_issues": 14,
             "owner": "girliemac",
             "repo": "a-picture-is-worth-a-1000-words",
-            "stars": 11398,
+            "stars": 11399,
             "topics": []
           },
           "first_seen": "2026-08-28T22:22:50.899Z"
@@ -254,7 +254,7 @@
             "open_issues": 14,
             "owner": "girliemac",
             "repo": "a-picture-is-worth-a-1000-words",
-            "stars": 11398,
+            "stars": 11399,
             "topics": []
           },
           "first_seen": "2026-08-28T22:22:50.899Z"
@@ -275,7 +275,7 @@
             "open_issues": 91,
             "owner": "roboflow",
             "repo": "notebooks",
-            "stars": 9757,
+            "stars": 9758,
             "topics": [
               "automatic-labeling-system",
               "computer-vision",
@@ -317,7 +317,7 @@
             "open_issues": 41,
             "owner": "cpp-best-practices",
             "repo": "cppbestpractices",
-            "stars": 8860,
+            "stars": 8861,
             "topics": [
               "best-practices",
               "cpp"
@@ -341,7 +341,7 @@
             "open_issues": 41,
             "owner": "cpp-best-practices",
             "repo": "cppbestpractices",
-            "stars": 8860,
+            "stars": 8861,
             "topics": [
               "best-practices",
               "cpp"
@@ -362,10 +362,10 @@
             "language": null,
             "license": "NOASSERTION",
             "last_commit": "2024-09-22T20:24:10Z",
-            "open_issues": 54,
+            "open_issues": 55,
             "owner": "kiloreux",
             "repo": "awesome-robotics",
-            "stars": 7334,
+            "stars": 7336,
             "topics": [
               "robotics"
             ]
@@ -388,7 +388,7 @@
             "open_issues": 5,
             "owner": "dair-ai",
             "repo": "ML-Course-Notes",
-            "stars": 6706,
+            "stars": 6709,
             "topics": [
               "ai",
               "data-science",
@@ -504,10 +504,10 @@
             "language": null,
             "license": "CC0-1.0",
             "last_commit": "2023-11-20T07:13:29Z",
-            "open_issues": 15,
+            "open_issues": 16,
             "owner": "Ly0n",
             "repo": "awesome-robotic-tooling",
-            "stars": 3931,
+            "stars": 3932,
             "topics": [
               "aerospace",
               "artificial-intelligence",
@@ -601,7 +601,7 @@
             "open_issues": 1,
             "owner": "michiganrobotics",
             "repo": "rob501",
-            "stars": 3074,
+            "stars": 3076,
             "topics": []
           },
           "first_seen": "2026-08-28T22:22:50.899Z"
@@ -618,11 +618,11 @@
             "id": 509475567,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-30T09:14:08Z",
-            "open_issues": 95,
+            "last_commit": "2026-12-01T15:03:18Z",
+            "open_issues": 91,
             "owner": "ShisatoYano",
             "repo": "AutonomousVehicleControlBeginnersGuide",
-            "stars": 1972,
+            "stars": 1973,
             "topics": [
               "algorithm",
               "autonomous-driving",
@@ -664,7 +664,7 @@
             "open_issues": 8,
             "owner": "changh95",
             "repo": "visual-slam-roadmap",
-            "stars": 1835,
+            "stars": 1836,
             "topics": [
               "awesome",
               "awesome-list",
@@ -765,10 +765,10 @@
             "language": null,
             "license": null,
             "last_commit": "2026-05-31T20:20:18Z",
-            "open_issues": 17,
+            "open_issues": 18,
             "owner": "msadowski",
             "repo": "awesome-weekly-robotics",
-            "stars": 1097,
+            "stars": 1098,
             "topics": [
               "3d-printing",
               "automation",
@@ -1487,7 +1487,7 @@
             "open_issues": 30,
             "owner": "gaoxiang12",
             "repo": "slambook-en",
-            "stars": 1945,
+            "stars": 1947,
             "topics": []
           },
           "first_seen": "2026-08-28T22:22:50.899Z"
@@ -1508,7 +1508,7 @@
             "open_issues": 6,
             "owner": "fmrico",
             "repo": "book_ros2",
-            "stars": 846,
+            "stars": 847,
             "topics": []
           },
           "first_seen": "2026-08-28T22:22:50.899Z"
@@ -1577,7 +1577,7 @@
             "open_issues": 5,
             "owner": "nasa",
             "repo": "NASA-3D-Resources",
-            "stars": 3886,
+            "stars": 3888,
             "topics": []
           },
           "first_seen": "2026-08-28T22:22:50.899Z"
@@ -1598,7 +1598,7 @@
             "open_issues": 14,
             "owner": "youngguncho",
             "repo": "awesome-slam-datasets",
-            "stars": 1952,
+            "stars": 1953,
             "topics": []
           },
           "first_seen": "2026-08-28T22:22:50.899Z"
@@ -1619,7 +1619,7 @@
             "open_issues": 14,
             "owner": "youngguncho",
             "repo": "awesome-slam-datasets",
-            "stars": 1952,
+            "stars": 1953,
             "topics": []
           },
           "first_seen": "2026-08-28T22:22:50.899Z"
@@ -1640,7 +1640,7 @@
             "open_issues": 7,
             "owner": "szenergy",
             "repo": "awesome-lidar",
-            "stars": 1379,
+            "stars": 1380,
             "topics": [
               "3d",
               "3d-lidar",
@@ -1676,7 +1676,7 @@
             "open_issues": 29,
             "owner": "osrf",
             "repo": "gazebo_models",
-            "stars": 1340,
+            "stars": 1341,
             "topics": [
               "3d-models",
               "gazebo",
@@ -2215,11 +2215,11 @@
             "id": 574523116,
             "language": "MDX",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-30T03:15:19Z",
+            "last_commit": "2026-12-02T08:22:38Z",
             "open_issues": 103,
             "owner": "f",
             "repo": "prompts.chat",
-            "stars": 178965,
+            "stars": 179095,
             "topics": [
               "ai",
               "artificial-intelligence",
@@ -2255,11 +2255,11 @@
             "id": 74627617,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-12-01T01:14:29Z",
-            "open_issues": 164,
+            "last_commit": "2026-12-02T10:05:54Z",
+            "open_issues": 163,
             "owner": "commaai",
             "repo": "openpilot",
-            "stars": 64272,
+            "stars": 64285,
             "topics": [
               "advanced-driver-assistance-systems",
               "driver-assistance-systems",
@@ -2284,7 +2284,7 @@
             "open_issues": 834,
             "owner": "ageitgey",
             "repo": "face_recognition",
-            "stars": 56922,
+            "stars": 56923,
             "topics": [
               "face-detection",
               "face-recognition",
@@ -2307,10 +2307,10 @@
             "language": "Jupyter Notebook",
             "license": "Apache-2.0",
             "last_commit": "2024-09-18T17:46:55Z",
-            "open_issues": 600,
+            "open_issues": 599,
             "owner": "facebookresearch",
             "repo": "segment-anything",
-            "stars": 55204,
+            "stars": 55212,
             "topics": []
           },
           "first_seen": "2026-08-28T22:22:50.899Z"
@@ -2331,7 +2331,7 @@
             "open_issues": 107,
             "owner": "AtsushiSakai",
             "repo": "PythonRobotics",
-            "stars": 31001,
+            "stars": 31015,
             "topics": [
               "algorithm",
               "animation",
@@ -2369,7 +2369,7 @@
             "open_issues": 1050,
             "owner": "ApolloAuto",
             "repo": "apollo",
-            "stars": 26921,
+            "stars": 26928,
             "topics": [
               "apollo",
               "autonomous-driving",
@@ -2396,7 +2396,7 @@
             "open_issues": 781,
             "owner": "microsoft",
             "repo": "AirSim",
-            "stars": 18643,
+            "stars": 18654,
             "topics": [
               "ai",
               "airsim",
@@ -2435,7 +2435,7 @@
             "open_issues": 30,
             "owner": "ArthurSonzogni",
             "repo": "FTXUI",
-            "stars": 10922,
+            "stars": 10926,
             "topics": [
               "arthursonzogni",
               "ascii",
@@ -2490,7 +2490,7 @@
             "open_issues": 806,
             "owner": "raulmur",
             "repo": "ORB_SLAM2",
-            "stars": 10281,
+            "stars": 10285,
             "topics": []
           },
           "first_seen": "2026-08-28T22:22:50.899Z"
@@ -2511,7 +2511,7 @@
             "open_issues": 187,
             "owner": "TixiaoShan",
             "repo": "LIO-SAM",
-            "stars": 4991,
+            "stars": 4993,
             "topics": [
               "3d-mapping",
               "lidar-inertial",
@@ -2543,7 +2543,7 @@
             "open_issues": 187,
             "owner": "TixiaoShan",
             "repo": "LIO-SAM",
-            "stars": 4991,
+            "stars": 4993,
             "topics": [
               "3d-mapping",
               "lidar-inertial",
@@ -2575,7 +2575,7 @@
             "open_issues": 175,
             "owner": "cvg",
             "repo": "Hierarchical-Localization",
-            "stars": 4274,
+            "stars": 4278,
             "topics": [
               "deep-learning",
               "feature-matching",
@@ -2600,11 +2600,11 @@
             "id": 86362856,
             "language": "Jupyter Notebook",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-30T22:39:03Z",
-            "open_issues": 24,
+            "last_commit": "2026-12-02T01:50:21Z",
+            "open_issues": 23,
             "owner": "borglab",
             "repo": "gtsam",
-            "stars": 3810,
+            "stars": 3813,
             "topics": [
               "estimation",
               "perception",
@@ -2626,11 +2626,11 @@
             "id": 33467565,
             "language": "C++",
             "license": "MIT",
-            "last_commit": "2026-11-28T12:59:51Z",
+            "last_commit": "2026-12-01T17:50:27Z",
             "open_issues": 68,
             "owner": "petercorke",
             "repo": "robotics-toolbox-python",
-            "stars": 3606,
+            "stars": 3607,
             "topics": [
               "dynamics",
               "hessian",
@@ -2748,7 +2748,7 @@
             "open_issues": 10,
             "owner": "jslee02",
             "repo": "awesome-robotics-libraries",
-            "stars": 3125,
+            "stars": 3129,
             "topics": [
               "awesome",
               "awesome-list",
@@ -2806,7 +2806,7 @@
             "open_issues": 123,
             "owner": "ethz-asl",
             "repo": "maplab",
-            "stars": 2896,
+            "stars": 2897,
             "topics": [
               "mapping",
               "not-matlab",
@@ -2831,7 +2831,7 @@
             "open_issues": 4,
             "owner": "zhm-real",
             "repo": "MotionPlanning",
-            "stars": 2767,
+            "stars": 2768,
             "topics": [
               "autonomous-vehicles",
               "frenet-frames",
@@ -2868,7 +2868,7 @@
             "open_issues": 40,
             "owner": "ZJU-FAST-Lab",
             "repo": "ego-planner",
-            "stars": 2764,
+            "stars": 2765,
             "topics": []
           },
           "first_seen": "2026-08-28T22:22:50.899Z"
@@ -2921,10 +2921,10 @@
             "language": "C++",
             "license": "LGPL-2.1",
             "last_commit": "2026-11-02T20:12:24Z",
-            "open_issues": 46,
+            "open_issues": 47,
             "owner": "SteveMacenski",
             "repo": "slam_toolbox",
-            "stars": 2740,
+            "stars": 2742,
             "topics": []
           },
           "first_seen": "2026-08-28T22:22:50.899Z"
@@ -2942,10 +2942,10 @@
             "language": "Python",
             "license": "NOASSERTION",
             "last_commit": "2026-11-27T07:41:03Z",
-            "open_issues": 140,
+            "open_issues": 145,
             "owner": "ARISE-Initiative",
             "repo": "robosuite",
-            "stars": 2726,
+            "stars": 2728,
             "topics": [
               "physics-simulation",
               "reinforcement-learning",
@@ -3001,7 +3001,7 @@
             "open_issues": 126,
             "owner": "koide3",
             "repo": "hdl_graph_slam",
-            "stars": 2351,
+            "stars": 2352,
             "topics": [
               "hdl-graph-slam",
               "lidar",
@@ -3030,7 +3030,7 @@
             "open_issues": 134,
             "owner": "cruise-automation",
             "repo": "webviz",
-            "stars": 2342,
+            "stars": 2343,
             "topics": []
           },
           "first_seen": "2026-08-28T22:22:50.899Z"
@@ -3068,11 +3068,11 @@
             "id": 13708826,
             "language": "C++",
             "license": "BSD-3-Clause",
-            "last_commit": "2026-11-30T19:02:29Z",
+            "last_commit": "2026-12-01T14:12:36Z",
             "open_issues": 19,
             "owner": "MRPT",
             "repo": "mrpt",
-            "stars": 2177,
+            "stars": 2179,
             "topics": [
               "autonomous-driving",
               "c-plus-plus",
@@ -3135,7 +3135,7 @@
             "open_issues": 621,
             "owner": "moveit",
             "repo": "moveit1",
-            "stars": 2099,
+            "stars": 2100,
             "topics": []
           },
           "first_seen": "2026-08-28T22:22:50.899Z"
@@ -3246,7 +3246,7 @@
             "language": null,
             "license": "CC0-1.0",
             "last_commit": "2026-10-11T11:12:35Z",
-            "open_issues": 2,
+            "open_issues": 3,
             "owner": "robot-descriptions",
             "repo": "awesome-robot-descriptions",
             "stars": 1712,
@@ -3429,7 +3429,7 @@
             "open_issues": 0,
             "owner": "mangdangroboticsclub",
             "repo": "mini_pupper",
-            "stars": 1229,
+            "stars": 1232,
             "topics": []
           },
           "first_seen": "2026-08-28T22:22:50.899Z"
@@ -3519,7 +3519,7 @@
             "open_issues": 31,
             "owner": "koide3",
             "repo": "small_gicp",
-            "stars": 1087,
+            "stars": 1088,
             "topics": [
               "cpp",
               "icp",
@@ -3551,7 +3551,7 @@
             "open_issues": 21,
             "owner": "MichaelFYang",
             "repo": "far_planner",
-            "stars": 1043,
+            "stars": 1045,
             "topics": []
           },
           "first_seen": "2026-08-28T22:22:50.899Z"
@@ -3611,7 +3611,7 @@
             "language": "C++",
             "license": "BSD-3-Clause",
             "last_commit": "2026-11-25T10:10:06Z",
-            "open_issues": 34,
+            "open_issues": 35,
             "owner": "Fields2Cover",
             "repo": "Fields2Cover",
             "stars": 939,
@@ -3862,7 +3862,7 @@
             "open_issues": 2,
             "owner": "AtsushiSakai",
             "repo": "MATLABRobotics",
-            "stars": 698,
+            "stars": 699,
             "topics": [
               "autonomous-driving",
               "autonomous-vehicles",
@@ -3925,7 +3925,7 @@
             "open_issues": 13,
             "owner": "cvg",
             "repo": "SOLD2",
-            "stars": 598,
+            "stars": 597,
             "topics": []
           },
           "first_seen": "2026-08-28T22:22:50.899Z"
@@ -4001,7 +4001,7 @@
             "open_issues": 5,
             "owner": "hailanyi",
             "repo": "3D-Detection-Tracking-Viewer",
-            "stars": 535,
+            "stars": 534,
             "topics": [
               "3d-object-detection",
               "3d-object-tracking",
@@ -4029,7 +4029,7 @@
             "open_issues": 13,
             "owner": "TiagoCortinhal",
             "repo": "SalsaNext",
-            "stars": 474,
+            "stars": 475,
             "topics": [
               "3d-lidar-data",
               "bayesian-network",
@@ -4549,7 +4549,7 @@
             "open_issues": 0,
             "owner": "luigifreda",
             "repo": "3dmr",
-            "stars": 301,
+            "stars": 302,
             "topics": [
               "3d-path-planning",
               "3d-robotics",
@@ -5035,8 +5035,8 @@
             "id": 826169557,
             "language": "Rust",
             "license": "AGPL-3.0",
-            "last_commit": "2026-12-01T01:09:10Z",
-            "open_issues": 688,
+            "last_commit": "2026-12-01T18:21:35Z",
+            "open_issues": 686,
             "owner": "cerulion-inc",
             "repo": "cerulion",
             "stars": 145,
@@ -5467,7 +5467,7 @@
             "open_issues": 6,
             "owner": "mstoelzle",
             "repo": "solving-occlusion",
-            "stars": 57,
+            "stars": 58,
             "topics": [
               "deep-learning",
               "inpainting",
@@ -5677,7 +5677,7 @@
             "id": 1460376192,
             "language": "Python",
             "license": "AGPL-3.0",
-            "last_commit": "2026-11-30T09:47:18Z",
+            "last_commit": "2026-12-01T18:05:44Z",
             "open_issues": 15,
             "owner": "palcode",
             "repo": "opendronelab",
@@ -5822,7 +5822,7 @@
             "open_issues": 0,
             "owner": "ros-wg-delib",
             "repo": "awesome-ros-deliberation",
-            "stars": 191,
+            "stars": 192,
             "topics": [
               "awesome",
               "awesome-list",
@@ -5890,7 +5890,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T02:12:57.539Z",
+    "last_updated": "2026-12-02T10:55:47.542Z",
     "original_repository_info": {
       "archived": false,
       "description": "Useful links of different content related to AI, Computer Vision, and Robotics.",
@@ -5902,7 +5902,7 @@
       "open_issues": 0,
       "owner": "mathiasmantelli",
       "repo": "awesome-mobile-robotics",
-      "stars": 790,
+      "stars": 791,
       "topics": [
         "autonomous-robots",
         "autonomous-systems",
